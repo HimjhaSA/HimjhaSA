@@ -1,0 +1,180 @@
+<div align="center">
+
+# Himanshu Jha
+
+### Sr. Solution Architect · Sr. Forward Deployment Engineer
+
+**Sovereign Cloud · Private Cloud · Public Cloud · On-Premises · Multi-Site · Multi-Cloud**
+
+![Role](https://img.shields.io/badge/Role-Solution%20Architect-0A66C2?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-HA%20%7C%20DR%20%7C%20Multi--Cloud-2E7D32?style=for-the-badge)
+![Location](https://img.shields.io/badge/New%20Delhi-India-F57C00?style=for-the-badge)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](http://linkedin.com/in/himanshujha-73707b25b)
+[![Email](https://img.shields.io/badge/Email-jhahimanshu668%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jhahimanshu668@gmail.com)
+
+*I turn complex requirements into scalable, highly available platforms, from HLD and LLD to production go-live.*
+
+</div>
+
+---
+
+## 🧭 How I work
+
+```mermaid
+flowchart LR
+  A[Discovery] --> B[HLD]
+  B --> C[LLD]
+  C --> D[BOQ / BOM]
+  D --> E[PoC]
+  E --> F[Deploy]
+  F --> G[DC-DR validation]
+  G --> H[Go-live]
+```
+
+---
+
+## 🛠️ Skills
+
+<div align="center">
+
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=flat-square&logo=ceph&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white)
+
+</div>
+
+| | |
+|---|---|
+| ☁️ **Private / sovereign cloud** | OpenStack (Nova, custom images, multi-tenant), Kolla-Ansible, bare-metal, Ceph |
+| 🌐 **Public cloud** | Azure, AWS, AKS, Azure Network Manager, Azure Virtual Desktop |
+| 🛡️ **HA & DR** | HA multi-site, DC-DR, PITR, MetalLB, Veeam (BaaS / DRaaS) |
+| 📐 **Architecture** | HLD, LLD, 3-tier, hub-and-spoke, multi-site, multi-cloud, BOQ/BOM, sizing, PoCs |
+| 🔄 **Data platforms** | Kafka, Debezium (CDC), multi-DB replication, real-time pipelines |
+| ⚙️ **Automation & CI/CD** | Terraform, Ansible, Azure DevOps, Jenkins, Kubernetes |
+| 🖥️ **Virtualization & VDI** | VMware, Hyper-V, Citrix, Linux VDI, GPU slicing |
+| 🔐 **Observability & security** | Grafana, Zabbix, Zscaler, zero-trust, CrowdStrike, SentinelOne, SIEM, Intune |
+| 🚚 **Migration** | AWS→Azure, VMware→AWS, G-Suite→Office 365, Hystax |
+
+---
+
+## 🚀 Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏗️ Sovereign / private cloud platform (Fluid)
+`Kubernetes` `MetalLB` `HA multi-site` `DC-DR`
+
+Built from scratch for multiple clients on-prem and private cloud, with HA multi-site architecture, MetalLB load balancing and DR readiness across primary and DR data centers.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔁 PITR and Orbiter on ACE
+`PITR` `Orbiter` `ACE`
+
+Point-in-time recovery for the platform, with Orbiter deployed on ACE to strengthen data protection and recoverability.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🤖 Automated OpenStack deployment
+`OpenStack` `Terraform` `Kolla-Ansible`
+
+End-to-end automation of OpenStack backend deployments.
+
+</td>
+<td valign="top">
+
+### 📡 Real-time pipelines
+`Kafka` `Debezium` `CDC`
+
+CDC pipelines with multi-DB setups and replication for multiple clients.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 📄 HLD, LLD and BOQ/BOM
+Client-facing design from requirements through sizing, deployment and production go-live.
+
+</td>
+<td valign="top">
+
+### ☁️ Azure platform
+`AKS` `Azure Network Manager` `Azure DevOps` `Jenkins` `Ceph`
+
+AKS platform with centralized networking and governance, CI/CD on Azure DevOps and Jenkins with Terraform, Ceph-backed persistent storage, and enterprise Azure migrations with minimal downtime.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🧩 OpenStack public and private cloud
+`OpenStack` `Nova` `WHMCS`
+
+Multi-tenant cloud with custom image lifecycle and a WHMCS self-service portal for provisioning, billing and customer lifecycle.
+
+</td>
+<td valign="top">
+
+### 🏢 Data center setups
+Multiple builds at CTRLS and Yotta with HA, redundancy and multi-cloud connectivity, plus Azure infrastructure from procurement to datacenter integration.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🖥️ AVD and Linux VDI
+`AVD` `VMware` `Hyper-V`
+
+GPU-sliced desktops for graphics-intensive workloads across regions.
+
+</td>
+<td valign="top">
+
+### 🚚 Cloud migrations
+AWS→Azure, VMware→AWS and G-Suite→Office 365 with minimal downtime.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔐 Multi-cloud security and monitoring
+`Zscaler` `CrowdStrike` `SentinelOne` `SIEM` `Zabbix` `Grafana` `Veeam` `Intune`
+
+Zero-trust and firewalling across clouds with EDR/SIEM integration, proactive monitoring, and backup and DR.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 Reference architectures
+
+Generic designs with no client data: [**cloud-reference-architectures**](https://github.com/HimjhaSA/cloud-reference-architectures) covers hub-and-spoke, 3-tier, multi-site, DC-DR, PITR, Kafka-Debezium, OpenStack and multi-cloud.
+
+<div align="center">
+
+*Open to Solution Architect and Principal Cloud Architect roles.*
+
+</div>
