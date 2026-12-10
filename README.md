@@ -156,6 +156,24 @@ AWS→Azure, VMware→AWS and G-Suite→Office 365 with minimal downtime.
 </td>
 </tr>
 <tr>
+<td valign="top">
+
+### ☁️ AWS to Azure migration architecture
+`AWS` `Azure` `Hub-and-spoke` `Azure Network Manager` `Hystax`
+
+Landing zone, coexistence connectivity, replication and wave-based cut-over with rollback, delivered for multiple clients and running in production. [Read the case study](https://github.com/HimjhaSA/solution-architect-playbook/blob/main/case-studies/aws-to-azure-migration.md).
+
+</td>
+<td valign="top">
+
+### 📋 BOQ / BOM for multiple clients
+`Sizing` `BOQ` `BOM` `HA` `DC-DR`
+
+Capacity model to BOQ to BOM with HA, DR and growth explicit, used by clients today. [Read the case study](https://github.com/HimjhaSA/solution-architect-playbook/blob/main/case-studies/boq-bom-delivery.md).
+
+</td>
+</tr>
+<tr>
 <td colspan="2" valign="top">
 
 ### 🔐 Multi-cloud security and monitoring
@@ -169,11 +187,9 @@ Zero-trust and firewalling across clouds with EDR/SIEM integration, proactive mo
 
 ---
 
-## 📚 Solution Architect Playbook
+## 📚 Reference architectures
 
-How I take a platform from requirement to go-live: system context, HLD/LLD/BOQ templates, DC-DR and PITR design guides, and runnable OpenStack, MetalLB and Kafka-Debezium samples. Generic material with no client data: [**solution-architect-playbook**](https://github.com/HimjhaSA/solution-architect-playbook).
-
----
+Generic designs with no client data: [**cloud-reference-architectures**](https://github.com/HimjhaSA/cloud-reference-architectures) covers hub-and-spoke, 3-tier, multi-site, DC-DR, PITR, Kafka-Debezium, OpenStack and multi-cloud.
 
 <div align="center">
 
