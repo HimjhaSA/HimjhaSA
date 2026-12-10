@@ -169,9 +169,11 @@ Zero-trust and firewalling across clouds with EDR/SIEM integration, proactive mo
 
 ---
 
-## 📚 Reference architectures
+## 📚 Solution Architect Playbook
 
-Generic designs with no client data: [**cloud-reference-architectures**](https://github.com/HimjhaSA/cloud-reference-architectures) covers hub-and-spoke, 3-tier, multi-site, DC-DR, PITR, Kafka-Debezium, OpenStack and multi-cloud.
+How I take a platform from requirement to go-live: system context, HLD/LLD/BOQ templates, DC-DR and PITR design guides, and runnable OpenStack, MetalLB and Kafka-Debezium samples. Generic material with no client data: [**solution-architect-playbook**](https://github.com/HimjhaSA/solution-architect-playbook).
+
+---
 
 <div align="center">
 
