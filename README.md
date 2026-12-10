@@ -176,6 +176,16 @@ Capacity model to BOQ to BOM with HA, DR and growth explicit, used by clients to
 <tr>
 <td colspan="2" valign="top">
 
+### 🏗️ Azure hub-and-spoke for Prod and UAT
+`Azure` `Application Gateway WAF` `VPN Gateway` `Azure Firewall` `Private DNS` `SQL MI` `Entra ID`
+
+Recent client architecture: WAF entry for internal and external users, hybrid connectivity to multiple sites and AWS, central firewall and DNS, SQL Managed Instance, and a dedicated management subscription with Policy and RBAC. [Read the case study](https://github.com/HimjhaSA/solution-architect-playbook/blob/main/case-studies/azure-hub-spoke-prod-uat.md).
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 ### 🔐 Multi-cloud security and monitoring
 `Zscaler` `CrowdStrike` `SentinelOne` `SIEM` `Zabbix` `Grafana` `Veeam` `Intune`
 
