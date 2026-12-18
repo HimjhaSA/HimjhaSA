@@ -28,9 +28,18 @@
 
 <img src="assets/h_portfolio.svg" alt="Portfolio" width="100%"/>
 
-Interactive site with a clickable career journey, a reference architecture and 9 animated walkthroughs (OpenStack, Terraform, DC-DR, MetalLB, PITR, Kafka and Debezium, Azure landing zone, migration and CI/CD):
+<div align="center">
 
-**[himjhasa.github.io](https://himjhasa.github.io/)**
+[<img src="assets/portfolio.svg" alt="Portfolio website: career journey, reference architecture and 9 video walkthroughs" width="100%"/>](https://himjhasa.github.io/)
+
+| 🛤️ Career journey | 🏗️ Reference architecture | 🎬 Video walkthroughs |
+|:---:|:---:|:---:|
+| [Click through 4 stages](https://himjhasa.github.io/#experience) | [Click any block](https://himjhasa.github.io/) | [OpenStack and Terraform](https://himjhasa.github.io/#openstack) |
+| Ace Cloud to Coredge.io | HA multi-site and DC-DR | [DC-DR, MetalLB and PITR](https://himjhasa.github.io/#dc-dr) |
+| | | [Kafka and Debezium](https://himjhasa.github.io/#data-pipelines) |
+| | | [Azure landing zone and CI/CD](https://himjhasa.github.io/#azure-devops) |
+
+</div>
 
 ---
 
