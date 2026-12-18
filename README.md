@@ -6,23 +6,27 @@
 
 **Sovereign Cloud · Private Cloud · Public Cloud · On-Premises · Multi-Site · Multi-Cloud**
 
-![Role](https://img.shields.io/badge/Role-Solution%20Architect-0A66C2?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-HA%20%7C%20DR%20%7C%20Multi--Cloud-2E7D32?style=for-the-badge)
-![Location](https://img.shields.io/badge/New%20Delhi-India-F57C00?style=for-the-badge)
+![Role](https://img.shields.io/badge/Role-Solution%20Architect-0E2038?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-HA%20%7C%20DR%20%7C%20Multi--Cloud-0E2038?style=for-the-badge)
+![Location](https://img.shields.io/badge/New%20Delhi-India-0E2038?style=for-the-badge)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-himjhasa.github.io-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=black)](https://himjhasa.github.io/)
 ![Status](https://img.shields.io/badge/Open%20to%20roles-Solution%20Architect-34F5C5?style=for-the-badge)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](http://linkedin.com/in/himanshujha-73707b25b)
-[![Email](https://img.shields.io/badge/Email-jhahimanshu668%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jhahimanshu668@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0E2038?style=flat-square&logo=linkedin&logoColor=22D3EE)](http://linkedin.com/in/himanshujha-73707b25b)
+[![Email](https://img.shields.io/badge/Email-jhahimanshu668%40gmail.com-0E2038?style=flat-square&logo=gmail&logoColor=22D3EE)](mailto:jhahimanshu668@gmail.com)
 
 *I turn complex requirements into scalable, highly available platforms, from HLD and LLD to production go-live.*
+
+<img src="assets/stats.svg" alt="5+ years in cloud, 4 companies, 9 video walkthroughs, 5 certifications" width="100%"/>
+
+<img src="assets/terminal.svg" alt="Terminal summary" width="100%"/>
 
 </div>
 
 ---
 
-## 🌐 Portfolio
+<img src="assets/h_portfolio.svg" alt="Portfolio" width="100%"/>
 
 Interactive site with a clickable career journey, a reference architecture and 9 animated walkthroughs (OpenStack, Terraform, DC-DR, MetalLB, PITR, Kafka and Debezium, Azure landing zone, migration and CI/CD):
 
@@ -30,7 +34,7 @@ Interactive site with a clickable career journey, a reference architecture and 9
 
 ---
 
-## 🏗️ Reference architecture
+<img src="assets/h_architecture.svg" alt="Reference architecture" width="100%"/>
 
 HA multi-site Kubernetes with DC-DR, PITR and infrastructure as code. A generic design, no client data.
 
@@ -42,7 +46,7 @@ HA multi-site Kubernetes with DC-DR, PITR and infrastructure as code. A generic 
 
 ---
 
-## 🛤️ Career journey
+<img src="assets/h_journey.svg" alt="Career journey" width="100%"/>
 
 ```mermaid
 flowchart LR
@@ -55,7 +59,7 @@ flowchart LR
 
 ---
 
-## 🧭 How I work
+<img src="assets/h_how.svg" alt="How I work" width="100%"/>
 
 ```mermaid
 flowchart LR
@@ -70,23 +74,23 @@ flowchart LR
 
 ---
 
-## 🛠️ Skills
+<img src="assets/h_skills.svg" alt="Skills" width="100%"/>
 
 <div align="center">
 
-![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=flat-square&logo=ceph&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat-square&logo=zabbix&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack-0E2038?style=flat-square&logo=openstack&logoColor=22D3EE)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0E2038?style=flat-square&logo=kubernetes&logoColor=22D3EE)
+![Terraform](https://img.shields.io/badge/Terraform-0E2038?style=flat-square&logo=terraform&logoColor=22D3EE)
+![Ansible](https://img.shields.io/badge/Ansible-0E2038?style=flat-square&logo=ansible&logoColor=22D3EE)
+![Kafka](https://img.shields.io/badge/Kafka-0E2038?style=flat-square&logo=apachekafka&logoColor=22D3EE)
+![Azure](https://img.shields.io/badge/Azure-0E2038?style=flat-square&logo=microsoftazure&logoColor=22D3EE)
+![AWS](https://img.shields.io/badge/AWS-0E2038?style=flat-square&logo=amazonaws&logoColor=22D3EE)
+![Grafana](https://img.shields.io/badge/Grafana-0E2038?style=flat-square&logo=grafana&logoColor=22D3EE)
+![Jenkins](https://img.shields.io/badge/Jenkins-0E2038?style=flat-square&logo=jenkins&logoColor=22D3EE)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0E2038?style=flat-square&logo=azuredevops&logoColor=22D3EE)
+![Ceph](https://img.shields.io/badge/Ceph-0E2038?style=flat-square&logo=ceph&logoColor=22D3EE)
+![VMware](https://img.shields.io/badge/VMware-0E2038?style=flat-square&logo=vmware&logoColor=22D3EE)
+![Zabbix](https://img.shields.io/badge/Zabbix-0E2038?style=flat-square&logo=zabbix&logoColor=22D3EE)
 
 </div>
 
@@ -104,7 +108,7 @@ flowchart LR
 
 ---
 
-## 🚀 Projects
+<img src="assets/h_projects.svg" alt="Projects" width="100%"/>
 
 <table>
 <tr>
@@ -233,7 +237,7 @@ Zero-trust and firewalling across clouds with EDR/SIEM integration, proactive mo
 
 ---
 
-## 📚 Solution Architect Playbook
+<img src="assets/h_playbook.svg" alt="Solution Architect Playbook" width="100%"/>
 
 How I take a platform from requirement to go-live: system context, HLD/LLD/BOQ templates, DC-DR and PITR design guides, case studies, and runnable OpenStack, MetalLB and Kafka-Debezium samples. Generic material with no client data: [**solution-architect-playbook**](https://github.com/HimjhaSA/solution-architect-playbook).
 
