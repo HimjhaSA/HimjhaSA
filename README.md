@@ -1,6 +1,6 @@
 <div align="center">
 
-# Himanshu Jha
+<img src="assets/banner.svg" alt="Himanshu Jha, Sr. Solution Architect" width="100%"/>
 
 ### Sr. Solution Architect · Sr. Forward Deployment Engineer
 
@@ -10,12 +10,48 @@
 ![Focus](https://img.shields.io/badge/Focus-HA%20%7C%20DR%20%7C%20Multi--Cloud-2E7D32?style=for-the-badge)
 ![Location](https://img.shields.io/badge/New%20Delhi-India-F57C00?style=for-the-badge)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-himjhasa.github.io-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=black)](https://himjhasa.github.io/)
+![Status](https://img.shields.io/badge/Open%20to%20roles-Solution%20Architect-34F5C5?style=for-the-badge)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](http://linkedin.com/in/himanshujha-73707b25b)
 [![Email](https://img.shields.io/badge/Email-jhahimanshu668%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jhahimanshu668@gmail.com)
 
 *I turn complex requirements into scalable, highly available platforms, from HLD and LLD to production go-live.*
 
 </div>
+
+---
+
+## 🌐 Portfolio
+
+Interactive site with a clickable career journey, a reference architecture and 9 animated walkthroughs (OpenStack, Terraform, DC-DR, MetalLB, PITR, Kafka and Debezium, Azure landing zone, migration and CI/CD):
+
+**[himjhasa.github.io](https://himjhasa.github.io/)**
+
+---
+
+## 🏗️ Reference architecture
+
+HA multi-site Kubernetes with DC-DR, PITR and infrastructure as code. A generic design, no client data.
+
+<div align="center">
+
+<img src="assets/architecture.svg" alt="Reference architecture: MetalLB VIP, two Kubernetes sites, DR data center, PITR, Kafka and Debezium, Terraform and Kolla-Ansible" width="100%"/>
+
+</div>
+
+---
+
+## 🛤️ Career journey
+
+```mermaid
+flowchart LR
+  A["01 Ace Cloud<br/>Cloud Engineer I and II"] --> B["02 Real Time Data Services<br/>Sr. Cloud Engineer"]
+  B --> C["03 Denave India<br/>Sr. Solution Architect"]
+  C --> D["04 Coredge.io<br/>Sr. Solution Architect<br/>and Sr. Forward Deployment Engineer"]
+```
+
+[Explore each stage on the site](https://himjhasa.github.io/#experience)
 
 ---
 
